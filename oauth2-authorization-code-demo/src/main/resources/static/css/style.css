@@ -1,0 +1,35 @@
+body {
+    background: linear-gradient(135deg, #f0f4f8, #e3efff);
+    font-family: "Segoe UI", sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card {
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    padding: 30px;
+    width: 400px;
+    background-color: #fff;
+}
+
+h1 {
+    font-weight: 600;
+    color: #007bff;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.btn {
+    border-radius: 30px;
+    font-weight: 500;
+}
+
+footer {
+    position: fixed;
+    bottom: 15px;
+    color: #666;
+    font-size: 0.9em;
+}
